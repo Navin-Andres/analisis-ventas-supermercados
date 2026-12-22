@@ -4,7 +4,7 @@
 Analizar el comportamiento de la ventas para identificar los productos con mayor demanda, las categorias mas rentables y los periodos con mejores resultados de ventas.
 
 ## Problematica
-El supermercado presenta dificultades para entender el comportamiento de sus ventas debido a que no cuenta un analisis enfocado de su información comercial. En los registro se desconoce cuales son los proeductos de mayor ingresos, que categorias tiene menor desempeño y los periodos de mes a mes de mayor actividad de ventas. Por esta razón se propone desarrollar un Dashboard en Power Bi que permita analizar las ventas que nos brinde información util para tomar la mejores decisiones.
+El supermercado presenta dificultades para entender el comportamiento de sus ventas debido a que no cuenta un analisis enfocado de su información comercial. En los registro se desconoce cuales son los productos de mayor ingresos, que categorias tiene menor desempeño y los periodos de mes a mes de mayor actividad de ventas. Por esta razón se propone desarrollar un Dashboard en Power Bi que permita analizar las ventas que nos brinde información util para tomar la mejores decisiones.
 
 ## Herramientas utilizadas
 Power BI, Power Query, Medidas DAX, Excel.
